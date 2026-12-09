@@ -488,10 +488,10 @@ End map Area -->
             if (!response.ok || !(result.success === true || result.success === 'true')) {
                 throw new Error(result.message || 'FormSubmit did not confirm success');
             }
-            status.textContent = 'Tack för ditt svar! Din OSA har skickats.';
+            status.textContent = 'Hvala na vašem odgovoru! uspješno je poslana.';
             status.style.color = '#2E7D32';
             form.reset();
-            button.textContent = 'Skickat!';
+            button.textContent = 'Poslano!';
         } catch (error) {
             console.error('RSVP submission failed:', error);
             status.textContent = 'Det gick inte att bekräfta att svaret skickades. Försök igen om en stund.';
